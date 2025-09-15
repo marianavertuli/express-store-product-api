@@ -38,7 +38,7 @@ MONGODB_TEST_CONNECTION_STRING=mongodb://localhost:27017/store_api_test
 1. Clone the repository and navigate to the project:
 
 ```bash
-git clone `REPO`
+git clone https://github.com/marianavertuli/express-store-product-api.git
 cd express-store-product-api
 ```
 
